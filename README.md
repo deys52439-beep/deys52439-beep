@@ -6,7 +6,7 @@
 ---
 
 #### 🛠️ Tech Stack & Skills
-- **Languages:** C, Python, JavaScript, HTML5, CSS3
+- **Languages:** C, Python, Java, HTML, CSS
 - **Tools & Platforms:** VS Code, Git & GitHub, Google Cloud, Adobe Photoshop
 - **Core Interests:** Data Science, Cyber Security, Web Development
 
@@ -14,7 +14,7 @@
 
 #### 🚀 Featured Work & Practice
 - **Number Guessing Game (C):** Console-based interactive game built using standard C libraries.
-- **Personal Productivity Dashboard:** Browser-based daily habit and study tracker built with HTML, CSS, and JavaScript.
+- **Personal Productivity Dashboard:** Browser-based daily habit and study tracker built with HTML, CSS, and Java.
 - **100+ C Programming Solutions:** Academic and logic-building programs covering loops, functions, and recursion.
 
 ---
